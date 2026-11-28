@@ -71,8 +71,8 @@ This project reflects my interest in moving from **security monitoring → to pr
 
 ## 🤝 Connect With Me
 
-📫 **Email:** syedibrahim@genesistechnologies.org  
-🔗 **LinkedIn:** https://www.linkedin.com/in/the-ibrahim/
+📫 **Email:** syedibraheem1711@gmail.com  
+🔗 **LinkedIn:** https://www.linkedin.com/in/the-syed-ibrahim/
 
 ---
 
